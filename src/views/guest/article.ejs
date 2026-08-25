@@ -1,0 +1,9 @@
+<%- include('../layout', { title: article.title }) %>
+  <div class="container">
+    <a class="back-link" href="/home">&larr; Back to all articles</a>
+    <h1><%= article.title %></h1>
+    <p class="date"><%= article.displayDate %></p>
+    <div class="article-content"><%= article.content %></div>
+  </div>
+</body>
+</html>

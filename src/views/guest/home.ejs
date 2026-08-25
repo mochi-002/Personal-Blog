@@ -1,0 +1,17 @@
+<%- include('../layout', { title: 'Personal Blog' }) %>
+  <div class="container">
+    <h1>Personal Blog</h1>
+    <ul class="article-list">
+      <% if (articles.length === 0) { %>
+        <li>No articles published yet.</li>
+      <% } %>
+      <% articles.forEach(function(article) { %>
+        <li>
+          <a href="/article/<%= article.id %>"><%= article.title %></a>
+          <span class="date"><%= article.displayDate %></span>
+        </li>
+      <% }) %>
+    </ul>
+  </div>
+</body>
+</html>

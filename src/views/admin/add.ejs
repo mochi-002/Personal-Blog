@@ -1,0 +1,16 @@
+<%- include('../layout', { title: 'New Article' }) %>
+  <div class="container">
+    <a class="back-link" href="/admin">&larr; Back to dashboard</a>
+    <h1>New Article</h1>
+    <% if (error) { %>
+      <p class="error"><%= error %></p>
+    <% } %>
+    <form method="POST" action="/new">
+      <input type="text" name="title" placeholder="Article Title" required />
+      <input type="date" name="publishedAt" required />
+      <textarea name="content" placeholder="Content"></textarea>
+      <button type="submit">Publish</button>
+    </form>
+  </div>
+</body>
+</html>

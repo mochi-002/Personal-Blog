@@ -1,0 +1,147 @@
+:root {
+  --border: #1a1a1a;
+  --muted: #8ea0b8;
+  --bg: #f5f7fa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Comic Sans MS', 'Segoe UI', system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--border);
+  margin: 0;
+  padding: 40px 20px;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #fff;
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  padding: 32px;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.article-list {
+  list-style: none;
+  padding: 0;
+  margin: 24px 0 0;
+}
+
+.article-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 14px 0;
+  border-bottom: 1px solid #e3e8ef;
+}
+
+.article-list li:last-child {
+  border-bottom: none;
+}
+
+.article-list a {
+  color: var(--border);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.article-list a:hover {
+  text-decoration: underline;
+}
+
+.date {
+  color: var(--muted);
+}
+
+.actions a,
+.actions button {
+  margin-left: 12px;
+  color: var(--muted);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font: inherit;
+  padding: 0;
+}
+
+.actions button:hover,
+.actions a:hover {
+  color: var(--border);
+}
+
+.add-link {
+  color: var(--border);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+input[type='text'],
+input[type='date'],
+input[type='password'],
+textarea {
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-family: inherit;
+  font-size: 1rem;
+  width: 100%;
+}
+
+textarea {
+  min-height: 320px;
+  resize: vertical;
+}
+
+button[type='submit'] {
+  align-self: flex-start;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 24px;
+  background: #fff;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button[type='submit']:hover {
+  background: var(--border);
+  color: #fff;
+}
+
+.error {
+  color: #c0392b;
+  font-weight: bold;
+}
+
+.article-content {
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: var(--muted);
+  text-decoration: none;
+}

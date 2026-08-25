@@ -1,0 +1,30 @@
+<%- include('../layout', { title: 'Admin — Personal Blog' }) %>
+  <div class="container">
+    <div class="topbar">
+      <h1>Personal Blog</h1>
+      <div>
+        <a class="add-link" href="/new">+ Add</a>
+        <form method="POST" action="/logout" style="display:inline; margin:0 0 0 16px;">
+          <button type="submit" style="border:none; background:none; color:var(--muted); cursor:pointer; font:inherit;">Log out</button>
+        </form>
+      </div>
+    </div>
+    <ul class="article-list">
+      <% if (articles.length === 0) { %>
+        <li>No articles yet. Click "+ Add" to publish your first one.</li>
+      <% } %>
+      <% articles.forEach(function(article) { %>
+        <li>
+          <span><%= article.title %></span>
+          <span class="actions">
+            <a href="/edit/<%= article.id %>">Edit</a>
+            <form method="POST" action="/delete/<%= article.id %>" style="display:inline;">
+              <button type="submit">Delete</button>
+            </form>
+          </span>
+        </li>
+      <% }) %>
+    </ul>
+  </div>
+</body>
+</html>
