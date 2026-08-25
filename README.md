@@ -6,7 +6,7 @@ them. Articles are stored as JSON files on the filesystem, with
 session-based admin authentication and no client-side JavaScript.
 A solution to the [roadmap.sh Personal Blog project](https://roadmap.sh/projects/personal-blog).
 
-**Live:** _not deployed yet — Railway link coming soon_
+**Live:** [Personal Blog](https://personal-blog-production-9032.up.railway.app/home)
 
 ## Requirements
 
